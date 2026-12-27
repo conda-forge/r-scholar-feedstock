@@ -3,7 +3,7 @@
 
 package:
   name: r-scholar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eb84b14c27f241c7c7c816bfd3eaa775115564ae9035f8f3a85418dd2150b275
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
